@@ -22,6 +22,7 @@ I also know some:
 
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=ajmalcolm&hide=stars)](https://github.com/stats-organization/github-stats-extended)
+
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=ajmalcolm&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=ajmalcolm&langs_count=4&theme=dark)
 
 
