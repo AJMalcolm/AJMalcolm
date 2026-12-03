@@ -1,6 +1,8 @@
 ### About Me
 
-Since graduating from the University of Exeter in 2019 with a bachelor's degree in Electronic Engineering I have worked as a high school teacher. After this I trained for 2 years as a Java SDET (Software Development Engineer in Test) and went on to work as an automation tester for an Insurance commpany. Prior to this I did a couple of years of freelance coding work in C# for the NHS constructing databases and spent many years working in the hospitality sector. I also hold Bronze, Silver and Gold Duke of Edinburgh Awards from my pre-University years.
+Since graduating from the University of Exeter in 2019 with a bachelor's degree in Electronic Engineering I have worked as a high school teacher. After this I trained for 2 years as a Java SDET (Software Development Engineer in Test) and went on to work as an automation tester for an Insurance commpany. Over the course of 3 years I progression from Junior Test Automation Engineer to Senior Test Automation Engineer. Prior to this I did a couple of years of freelance coding work in C# for the NHS constructing databases and spent many years working in the hospitality sector. I also hold Bronze, Silver and Gold Duke of Edinburgh Awards from my pre-University years.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alasdair-malcolm-ab0630132/)
 
 ### Skills
 
@@ -19,7 +21,7 @@ I also know some:
 ![GDScript](https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white)
 
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ajmalcolm&hide=stars)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=ajmalcolm&hide=stars)](https://github.com/stats-organization/github-stats-extended)
 
 
 <!--
